@@ -1,31 +1,31 @@
-import {Stack, Link} from "expo-router"
-import {View, StyleSheet} from "react-native"
 
-export default function NotFound(){
-  return(
+import { Stack, Link } from "expo-router";
+import { View, StyleSheet } from "react-native";
+
+export default function NotFound() {
+  return (
     <>
-      <Stack>
-        <Stack.Screen options={{title: "Oops not found", headerShown: false}}/>
-      </Stack>
+      <Stack.Screen options={{ title: "Oops not found", headerShown: false }} />
       <View style={styles.container}>
         <Link href="/" style={styles.button}>
           Go to home
-        </View>
-      </Link>
+        </Link>
+      </View>
     </>
-  )
+  );
 }
 
-const styles =  StyleSheet.create({
+const styles = StyleSheet.create({
   container: {
-    flex: 1, 
-    backgroundColor: '#25292e', 
-    justifyContent: 'center', 
+    flex: 1,
+    backgroundColor: '#25292e',
+    justifyContent: 'center',
     alignItems: 'center',
-  }, 
+  },
+
   button: {
-    fontSize: 20, 
+    fontSize: 20,
     textDecorationLine: 'underline',
-    color: "#fff"
-  }
-})
+    color: '#fff',
+  },
+});
