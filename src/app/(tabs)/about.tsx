@@ -1,12 +1,24 @@
-import {View, Text} from "react-native"
+import {View, Text, StyleSheet} from "react-native"
 
 
-export default function About (){
+export default function About(){
   return(
-    <View>
-      <Text>About Page </Text>
+    <View style={styles.container}>
+      <Text style={styles.text}>About Page </Text>
     </View>
   )
 }
+
+const styles  = StyleSheet.create({
+  container : {
+    flex: 1, 
+    backgroundColor: '#25292e', 
+    justifyContent: 'center', 
+    alignItems: 'center'
+  } , 
+  text: { 
+      color: '#fff'
+  }
+})
 
 
