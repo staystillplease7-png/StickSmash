@@ -1,30 +1,31 @@
-import {StyleSheet, Text, View, Pressable} from "react-native"
+import {StyleSheet, View, Text , Pressable} from "react-native"
 
 type Props = {
-  label: string;
-  theme ?: "primary";
-  onPress ?: () => void;
+   label : string; 
+   theme ?: "primary"; 
+  onPress ?: () => void; 
 }
 
-export default function Button ({label, theme, onPress}: Props){
-  if(theme === "primary"){
+export default function Button({theme, label , onPress}: Props){
+  if (theme === "primary") {
     return(
       <View style={styles.buttonContainer}>
         <Pressable style={[styles.button, styles.primaryButton]} onPress={onPress}>
-          <Text style={[styles.buttonLabel, {color: "#25292e"}]} >{label}</Text>
+          <Text style={[styles.buttonLabel, {color: "25292e"}]}>{label}</Text>
         </Pressable>
       </View>
-     
     )
   }
   return(
     <View style={styles.buttonContainer}>
       <Pressable style={styles.button} onPress={onPress}>
-        <Text style={styles.buttonLabel} >{label}</Text>
-      </Pressable> 
+        <Text style={styles.buttonLabel}>{label}</Text>
+      </Pressable>
     </View>
+
   )
 }
+
 
 const styles = StyleSheet.create({
   buttonContainer: {
