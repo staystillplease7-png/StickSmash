@@ -48,8 +48,12 @@ export default function Index(){
         setIsModalVisible(true);
     };
 
+    const onModalClose = () => {
+        setIsModalVisible(false);
+    };
+
     const onSaveImageAsync = async () => {
-      setIsModalVisible(false);
+        // saving comes later
     };
 
 
@@ -92,7 +96,7 @@ export default function Index(){
              label="Choose a photo"
              onPress={pickImageAsync}
            />
-           <Button label="Use this photo" onPress={() => setShowAppOptions("You pressed a button")}/>
+           <Button label="Use this photo" onPress={() => setShowAppOptions(true)}/>
         </View>
       )}
         <EmojiPicker isVisible={isModalVisible} onClose={onModalClose}>
